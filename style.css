@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Montserrat";
+    background-color: hsl(30, 38%, 92%);
+    font-size: 14px;
+    padding: 1.5rem;
+}
+
+.title,
+.price {
+    font-family: "Fraunces";
+    font-weight: 700;
+    font-size: 30px;
+    color:  hsl(212, 21%, 14%);
+}
+
+.card-main {
+    background-color: white;
+    border-radius: 10px;
+    max-width: 345px;
+    overflow: hidden;
+}
+
+.main-img img{
+    width: 100%;
+    height:100%;
+}
+
+.card-content {
+    padding: 30px;
+}
+
+.perfume {
+    color: hsl(228, 12%, 48%);
+    font-weight: 350;
+    margin-bottom: 20px;
+    font-size: 14px;
+    letter-spacing: 5px;
+}
+
+.title {
+    margin-bottom: 20px;
+}
+
+.text {
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color:  hsl(212, 21%, 14%);
+}
+
+.prices {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.price {
+    color: hsl(158, 36%, 37%);
+    margin-right: 20px;
+}
+
+.last-price {
+    color: hsl(158, 42%, 18%);
+}
+
+.btn {
+    all: unset;
+    background-color: hsl(158, 36%, 37%);
+    width: 100%;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    border-radius: 10px;
+    font-weight: 700;
+    display: flex;
+}
+
+.icon-btn {
+    margin-right: 10px;
+    height: 15px;
+}
+
+.btn:hover {
+    background-color: hsl(158, 42%, 18%);
+    cursor: pointer;
+}
+
+@media (min-width:760px){
+    .card-main{
+        min-width: 600px;
+        display: flex;
+        flex-direction: row;
+        height: 400px;
+    }
+
+    .main-img{
+        flex: 1;
+        width: 50%;
+    }
+
+    .main-img img{
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-content{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+}
